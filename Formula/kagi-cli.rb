@@ -5,21 +5,21 @@
 class KagiCli < Formula
   desc "Kagi CLI: secrets management for Korur"
   homepage "https://github.com/korurlabs/kagi-cli"
-  version "0.33.0"
+  version "0.34.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.33.0/kagi-cli_0.33.0_darwin_amd64.tar.gz"
-      sha256 "bab394766a1e2fb004a9e74894851938eadd0e16401a741787d2e6662fe15a81"
+      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.34.0/kagi-cli_0.34.0_darwin_amd64.tar.gz"
+      sha256 "7dee7d2bedff114cf3b91bd802f67dd13aa32327d7ef00659eab8f2cfcb0056b"
 
       define_method(:install) do
         bin.install "kagi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.33.0/kagi-cli_0.33.0_darwin_arm64.tar.gz"
-      sha256 "6b8b184412ccc3eee1434f24b1d67aef8e80cc2a996fac6ab091760c7ee894dc"
+      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.34.0/kagi-cli_0.34.0_darwin_arm64.tar.gz"
+      sha256 "01be60e41ee0df11c286de05d8452e9375978beacfe2b8d2484277a2b2974a79"
 
       define_method(:install) do
         bin.install "kagi"
@@ -29,15 +29,15 @@ class KagiCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.33.0/kagi-cli_0.33.0_linux_amd64.tar.gz"
-      sha256 "01431cfed0e5dbd1f3d7ae48ec9a3000bcf24dcf712b23b6c2824bd1c9fc0592"
+      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.34.0/kagi-cli_0.34.0_linux_amd64.tar.gz"
+      sha256 "46c81e15feb43e0783a3da0bfb2fa1422b98e956dfe064893024c1fbf1a0b559"
       define_method(:install) do
         bin.install "kagi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.33.0/kagi-cli_0.33.0_linux_arm64.tar.gz"
-      sha256 "c13f2495c56b53d82c74ef76040e091e60cb228e9d890246930da9e5fdc04c9b"
+      url "https://github.com/korurlabs/kagi-cli/releases/download/v0.34.0/kagi-cli_0.34.0_linux_arm64.tar.gz"
+      sha256 "467f9332293cec5a3631e926df977dadfbd100e568a666315104eab19b4000d8"
       define_method(:install) do
         bin.install "kagi"
       end
