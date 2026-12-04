@@ -16,8 +16,8 @@ cask "vantage" do
   # ---------------------------------------------------------------------------
   # BUMP THESE ON EACH RELEASE (the release workflow does this automatically)
   # ---------------------------------------------------------------------------
-  version "0.16.3"
-  sha256 "a40c2ebf55b4e357dd69c64f2fa2c832640dbe5b27e5389b0ba4847a2524edd4"
+  version "0.16.4"
+  sha256 "8531cde6b859ed42e50965dadb0c3959ffc1cbe900a8d40e1e3de9807fe0dda9"
 
   #           ^^^  run: shasum -a 256 Vantage-#{version}.zip
   # ---------------------------------------------------------------------------
