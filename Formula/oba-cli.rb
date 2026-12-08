@@ -5,13 +5,13 @@
 class ObaCli < Formula
   desc "Oba CLI: the Oba apps from your terminal, Kaya's signed agent config of Claude Code among them"
   homepage "https://github.com/korurlabs/oba-cli"
-  version "0.17.0"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/korurlabs/oba-cli/releases/download/v0.17.0/oba-cli_0.17.0_darwin_amd64.tar.gz"
-      sha256 "da73da6e437649cb7c339d85ab02b5abe1274362f2f5a95dae32263b157fada5"
+      url "https://github.com/korurlabs/oba-cli/releases/download/v0.18.0/oba-cli_0.18.0_darwin_amd64.tar.gz"
+      sha256 "2d9d4ed3d05240658d8cc6e06a3f9a759ecfa88d4d931429d2a4ea679f90090f"
 
       define_method(:install) do
         bin.install "oba"
@@ -19,8 +19,8 @@ class ObaCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/korurlabs/oba-cli/releases/download/v0.17.0/oba-cli_0.17.0_darwin_arm64.tar.gz"
-      sha256 "330bc04a8dc91d27061656a754b487c4533bb896012426d7d6bf94ee3e18692a"
+      url "https://github.com/korurlabs/oba-cli/releases/download/v0.18.0/oba-cli_0.18.0_darwin_arm64.tar.gz"
+      sha256 "adb3595497f6493c647707a0aa758b8c47b93662d9ff6638fdad672e71f63b4f"
 
       define_method(:install) do
         bin.install "oba"
@@ -31,16 +31,16 @@ class ObaCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/korurlabs/oba-cli/releases/download/v0.17.0/oba-cli_0.17.0_linux_amd64.tar.gz"
-      sha256 "a1a3b7ad7c83f081c14280ae082121a6ee5f3cc6dc031932513144459e6e90fe"
+      url "https://github.com/korurlabs/oba-cli/releases/download/v0.18.0/oba-cli_0.18.0_linux_amd64.tar.gz"
+      sha256 "02987aeb1568d64fd5c5cc76a2a270380110cf59d69f74616300cfefcb6b66b0"
       define_method(:install) do
         bin.install "oba"
         bin.install_symlink "oba" => "oba-kaya-launch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/korurlabs/oba-cli/releases/download/v0.17.0/oba-cli_0.17.0_linux_arm64.tar.gz"
-      sha256 "687903edde54ebddb7d9eec5acaceafe7cde8b157191bf51554b8b9d3262fdf7"
+      url "https://github.com/korurlabs/oba-cli/releases/download/v0.18.0/oba-cli_0.18.0_linux_arm64.tar.gz"
+      sha256 "503f5c2e9306d1b213980d3152553bfad9ff1b9accad338533f05e212e26f240"
       define_method(:install) do
         bin.install "oba"
         bin.install_symlink "oba" => "oba-kaya-launch"
