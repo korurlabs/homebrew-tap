@@ -3,13 +3,13 @@
   <channel>
     <title>Vantage</title>
     <item>
-      <title>Vantage 0.17.0</title>
-      <pubDate>Tue, 29 Dec 2026 10:27:39 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
-      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+      <title>Vantage 0.18.0</title>
+      <pubDate>Tue, 29 Dec 2026 18:08:53 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/korurlabs/homebrew-tap/releases/download/v0.17.0/Vantage-0.17.0.zip"
-                 type="application/octet-stream" sparkle:edSignature="tGCH9uT/aNX5Pd5ywWeCu87pS4/p7TFbGMgODB1bhAq2kRfaP5oCjrDsFbYCJ0oNfSIH7vNd2O9dPSVlX6OyBQ==" length="8270759" />
+      <enclosure url="https://github.com/korurlabs/homebrew-tap/releases/download/v0.18.0/Vantage-0.18.0.zip"
+                 type="application/octet-stream" sparkle:edSignature="IP501CmIPi/9qfWoY1LmNc4+PgIB1wYTqKYr/I9HD9IuNtq6R9mE/p85RYpBSqbvk9DnB5z9WDW5cFSILza5Cg==" length="8902284" />
     </item>
   </channel>
 </rss>
